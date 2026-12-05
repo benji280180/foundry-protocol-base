@@ -1397,4 +1397,9 @@ contract TelemetryRegistry {
         bool active;
     }
 
+    struct SessionVault_27210 {
+        uint256 id;
+        bool active;
+    }
+
 }
