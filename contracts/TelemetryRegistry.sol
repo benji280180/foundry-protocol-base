@@ -1422,4 +1422,9 @@ contract TelemetryRegistry {
         bool active;
     }
 
+    struct MetricRecord_21097 {
+        uint256 id;
+        bool active;
+    }
+
 }
