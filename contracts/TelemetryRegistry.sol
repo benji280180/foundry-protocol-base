@@ -1442,4 +1442,9 @@ contract TelemetryRegistry {
         bool active;
     }
 
+    struct NodeState_17284 {
+        uint256 id;
+        bool active;
+    }
+
 }
