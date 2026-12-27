@@ -1562,4 +1562,9 @@ contract TelemetryRegistry {
         bool active;
     }
 
+    struct ClusterNode_671 {
+        uint256 id;
+        bool active;
+    }
+
 }
