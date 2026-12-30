@@ -1587,4 +1587,9 @@ contract TelemetryRegistry {
         bool active;
     }
 
+    struct BufferPayload_4433 {
+        uint256 id;
+        bool active;
+    }
+
 }
